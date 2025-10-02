@@ -1,0 +1,99 @@
+body    {
+    /* background-color: yellowgreen; */
+    background-image: linear-gradient(180deg, yellowgreen, brown);
+}
+    <!--
+h1  {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color: brown;
+    text-align: center;
+}
+  
+
+ul {
+    font-family: 'Courier New', Courier, monospace;
+    list-style-type: square;
+    color: yellow;
+}
+
+
+ol {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    color:tomato;
+}
+
+img.scaledpics {
+    width:32.3%;
+    height: 300px;
+}
+
+
+a {
+    text-decoration:none;
+    color:yellow;
+    font-family:sans-serif;
+}
+
+a:hover {
+    color: brown;
+}
+
+
+img.Nav-bar-pic {
+    width:5%;
+}
+
+
+#navbar {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: brown;
+}
+
+#navbar li {
+  float: left;
+}
+
+#navbar li a {
+  display: block;
+  color: yellow;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+#navbar li a:hover {
+  background-color: brown;
+}
+
+ #maincontent {
+    width: 60%;
+    background-color: bisque;
+    padding: 20px;
+    border-color: aqua;
+    margin-left:auto;
+    margin-right: auto;
+} 
+
+.bananacover {
+    max-width: 300px;
+    max-height: 300px ;
+}
+
+style, td, tr{
+    border: 3px solid black;
+}
+
+td {
+    padding: 30px;
+}
+
+table{
+        border-collapse: collapse;
+        width: 70%;
+        background-color: chartreuse;
+        text-align: center;
+
+}
